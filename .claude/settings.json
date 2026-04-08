@@ -1,0 +1,20 @@
+{
+  "project": "brand-protection-system",
+  "description": "Multi-tenant brand protection platform",
+  "primaryFile": "CLAUDE.md",
+  "statusFile": "PROJECT_STATUS.md",
+  "ruflo": {
+    "enabled": true,
+    "initCommand": "npx claude-flow@alpha init",
+    "buildCommand": "npx claude-flow@alpha"
+  },
+  "rules": [
+    "Always read CLAUDE.md before writing any code",
+    "Always read PROJECT_STATUS.md to know current phase",
+    "Never skip review-gate states in workflow state machines",
+    "Never overwrite higher-authority data with lower-authority outputs",
+    "All AI outputs must store model name, timestamp, prompt version",
+    "All jobs must be idempotent",
+    "Never expose internal data to client-facing routes"
+  ]
+}
